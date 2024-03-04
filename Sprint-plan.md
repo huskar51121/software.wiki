@@ -1,1 +1,0 @@
-The sprint plan for this project is recorded here.

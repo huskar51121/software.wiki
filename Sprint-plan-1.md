@@ -1,0 +1,1 @@
+Collect and analyze requirements. Complete the technology selection and establish the preliminary database. Implement basic user login and payment functions. Realize the display of user trajectory in the front end.
